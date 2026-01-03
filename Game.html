@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Whack-a-Mole</title>
+    <link rel="stylesheet" href="Game.css">
+</head>
+<body>
+
+<div id="startScreen">
+    <h1>Whack a Mole</h1>
+    <p>Click the mole to gain the score +1</p>
+    <p>If you have score more than 20 your are pass</p>
+    <button id="startBtn">Start</button>
+</div>
+
+<div id="gameScreen" class="hidden">
+    <div id="infoBar">
+        <span>Score: <b id="score">0</b></span>
+        <span><b id="time">50</b>s</span>
+    </div>
+    <div id="grid"></div>
+</div>
+
+<div id="gameOverScreen" class="hidden">
+    <h2>Game Over!</h2>
+    <p>Total Score: <b id="finalScore">0</b></p>
+    <button id="restartBtn">Play Again</button>
+</div>
+
+<script src="Game.js"></script>
+</body>
+</html>

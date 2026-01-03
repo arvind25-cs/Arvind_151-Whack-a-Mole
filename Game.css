@@ -1,0 +1,67 @@
+body {
+    font-family: Poppins, sans-serif;
+    text-align: center;
+    background: whitesmoke;
+    color:  black;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border: none;
+    background: lightblue;
+    color: black;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+#startScreen{
+    font-size: large;
+    font-style: inherit;
+}
+
+#infoBar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 14px;
+    margin: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+    gap: 8px;
+    justify-content: center;
+    margin: 15px auto;
+}
+
+.cell {
+    width: 90px;
+    height: 90px;
+    background: wheat;
+    border: 2px solid gray;
+    position: relative;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.cell:active {
+    transform: scale(0.95);
+}
+
+.mole {
+    width: 50px;
+    height: 50px;
+    background: greenyellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
